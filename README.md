@@ -20,7 +20,7 @@ Visualizing the **Titanic** dataset from Kaggle using Python, Pandas, Matplotlib
 ### 2. Grouped bar chart – Survival rate by class and sex (Seaborn)
 ![Survival by class and sex](images/02_survival_by_class_sex_bar.png)
 
-### 3. Histogram – Age distribution by survival (Seaborn)
+### 3. Histogram – Age distribution by survival (Matplotlib)
 ![Age distribution](images/03_age_distribution_histogram.png)
 
 ### 4. Heatmap – Feature correlations (Seaborn)
